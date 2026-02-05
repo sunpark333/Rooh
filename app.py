@@ -17,10 +17,10 @@ from telegram.error import RetryAfter, TimedOut, NetworkError
 
 # ========================= CONFIG =========================
 BOT_TOKEN = os.getenv("BOT_TOKEN")
-LOG_CHANNEL_ID = -1003000809457
+LOG_CHANNEL_ID = -1003586285016
 DATA_FILE = "bot_data.json"
 RATE_DELAY = 1.5
-OWNER_ID = 7445620075
+OWNER_ID = 5360311781
 
 if not BOT_TOKEN:
     raise RuntimeError("BOT_TOKEN missing")
