@@ -1,10 +1,10 @@
 {
-  "admins": [7445620075],
+  "admins": [5360311781],
   "source": "-1001111111111",
   "dest": "-1002222222222",
   "button_enabled": true,
   "button_text": "🔔 Join Channel",
-  "button_url": "https://t.me/yourchannel",
+  "button_url": "https://t.me/+GUYb_268YrdlOTk1",
   "replace_words": {
     "Telegram": "TG"
   },
